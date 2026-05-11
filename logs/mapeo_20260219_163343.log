@@ -1,0 +1,73 @@
+[16:33:43] ======================================================================
+[16:33:43] MAPEO RR (s3270 - Linux/Docker)
+[16:33:43] ======================================================================
+[16:33:44] Conectando a 192.168.5.25:992...
+[16:33:47] Conectado
+[16:33:47]   --- PANTALLA [CONEXION] ---
+[16:33:47]    1| Inicio de Sesi?
+[16:33:47]    2| Sistema:   S10C78C2    Subsistema:   QINTER2           Pantalla: QPADEV0036
+[16:33:47]    3| Usuario . . . .
+[16:33:47]    4| Contrase? . .
+[16:33:47]    5| 
+[16:33:47]    6| 
+[16:33:47]    7| 
+[16:33:47]    8| 
+[16:33:47]    9| 
+[16:33:47]   10| 
+[16:33:47]   11| 
+[16:33:47]   12| 
+[16:33:47]   13| 
+[16:33:47]   14| 
+[16:33:47]   15| 
+[16:33:47]   16| 
+[16:33:47]   17| 
+[16:33:47]   18| 
+[16:33:47]   19| Este sistema  es  s?  para  prop?tos autorizados  por  TELMEX COLOMBIA S.A. El p
+[16:33:47]   20| ropietario   del   usuario  es  responsable del uso  y  de  las  operacioneso tr
+[16:33:47]   21| ansacciones que se realicen en el sistema con el mismo.   Si  a?no cuentacon  un
+[16:33:47]   22| usuario  para  el  cumplimiento de sus labores solic?elo ante  su jefeinmediat
+[16:33:47]   23| o       de      conformidad      con    el  procedimiento   establecido
+[16:33:47]   24| (C) COPYRIGHT IBM CORP. 1980, 2018.
+[16:33:47]   25| 
+[16:33:47]   26| 
+[16:33:47]   27| 
+[16:33:47]   28| 
+[16:33:47]   29| 
+[16:33:47]   30| 
+[16:33:47]   31| 
+[16:33:47]   32| 
+[16:33:47]   33| 
+[16:33:47]   34| 
+[16:33:47]   35| 
+[16:33:47]   36| 
+[16:33:47]   37| 
+[16:33:47]   38| 
+[16:33:47]   39| 
+[16:33:47]   40| 
+[16:33:47]   41| 
+[16:33:47]   42| 
+[16:33:47]   43| 
+[16:33:47]   --- FIN PANTALLA ---
+[16:33:47] 
+=== LOGIN ===
+[16:33:47] -> Enter Login
+[16:33:48]   Monitoreando errores en L24 durante 3s...
+[16:33:48]   ERROR [16:33:48.361] - No existe el usuario PEDROS.
+[16:33:48]   Captura guardada: captura_ERROR_1_Enter Login_20260219_163348_1.txt
+[16:33:51]   Total errores capturados: 1
+[16:33:51]   Error en LOGIN - PF(3)
+[16:33:51]   PF(3) para limpiar login
+[16:33:52]   Login limpiado
+[16:33:52] 
+=== LOGOUT ===
+[16:33:52]   -> PF(3) para salir de login
+[16:33:52]   PF(3) para limpiar login
+[16:33:53]   Login limpiado
+[16:33:53] 
+======================================================================
+[16:33:53] RESUMEN DE ERRORES (1 errores)
+[16:33:53] ======================================================================
+[16:33:53] 1. [16:33:48.361] Enter Login: - No existe el usuario PEDROS.
+[16:33:53] ======================================================================
+[16:33:53] 
+LOG: /app/logs/mapeo_20260219_163343.log

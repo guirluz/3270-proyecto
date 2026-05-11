@@ -1,0 +1,51 @@
+======================================================================
+CAPTURA DE PANTALLA - ERROR_1
+Contexto: PF14 Busqueda
+Timestamp: 2026-02-17 20:39:41
+======================================================================
+
+CTS000        BUSQUEDA Y CONSULTA DE SUSCRIPTORES Y DE UNIDADES
+Nom :
+Nombre               :
+Apellido(s)          :
+
+
+
+Direccion:
+Numero               :
+Calle                :
+No. Apartamento      :
+Codigo Comunidad     :
+Codigo Division      :
+Codigo Postal        :
+Etiqueta de la unidad:                                              N
+Nombre del Conyugue  :
+Equipo Inventario    : 3016650947
+Telefono             :
+Cuenta del Suscriptor:
+F12=Ult.Cta  F4=Calendar
+F2=NotasMisc F5=Calles                 F7=Cuenta    F8=BusNombre F9=Direccion
+F10=BuUnidad              F13=Equipos  F14=BusTelef F15=BuEtique F16=BuConyug
+F17=NotasCom                           F20=Tarifa   F21=BuAdicio F22=Borra
+El numero de telefono esta en blanco.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+======================================================================

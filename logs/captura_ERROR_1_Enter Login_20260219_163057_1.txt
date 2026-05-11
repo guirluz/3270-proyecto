@@ -1,0 +1,51 @@
+======================================================================
+CAPTURA DE PANTALLA - ERROR_1
+Contexto: Enter Login
+Timestamp: 2026-02-19 16:30:57
+======================================================================
+
+Inicio de Sesi?
+Sistema:   S10C78C2    Subsistema:   QINTER            Pantalla: QPADEV0036
+Usuario . . . .  MARIAL
+Contrase? . .
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Este sistema  es  s?  para  prop?tos autorizados  por  TELMEX COLOMBIA S.A. El p
+ropietario   del   usuario  es  responsable del uso  y  de  las  operacioneso tr
+ansacciones que se realicen en el sistema con el mismo.   Si  a?no cuentacon  un
+usuario  para  el  cumplimiento de sus labores solic?elo ante  su jefeinmediat
+o       de      conformidad      con    el  procedimiento   establecido CPF1120
+- No existe el usuario MARIAL.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+======================================================================

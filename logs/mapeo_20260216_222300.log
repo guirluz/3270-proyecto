@@ -1,0 +1,51 @@
+[22:23:00] ======================================================================
+[22:23:00] MAPEO RR (s3270 - Linux/Docker)
+[22:23:00] ======================================================================
+[22:23:01] Conectando a 192.168.5.25:992...
+[22:23:05] Conectado
+[22:23:05] 
+=== LOGIN ===
+[22:23:07] -> Enter Login
+[22:23:08]   Monitoreando errores en L24 durante 3s...
+[22:23:11]   No se detectaron errores
+[22:23:11]   Pantalla cambio
+[22:23:11]   Enter Login - OK
+[22:23:11] 
+=== INFO ===
+[22:23:11] -> Enter Info
+[22:23:12]   Monitoreando errores en L24 durante 3s...
+[22:23:15]   No se detectaron errores
+[22:23:15]   Pantalla cambio
+[22:23:15]   Enter Info - OK
+[22:23:15] 
+=== MENU ===
+[22:23:15] -> Enter Menu
+[22:23:16]   Monitoreando errores en L24 durante 3s...
+[22:23:19]   No se detectaron errores
+[22:23:19]   Pantalla cambio
+[22:23:19]   Enter Menu - OK
+[22:23:19] 
+=== BUSQUEDA ===
+[22:23:20] -> PF14 Busqueda
+[22:23:21]   Monitoreando errores en L24 durante 3s...
+[22:23:24]   No se detectaron errores
+[22:23:24]   Pantalla cambio
+[22:23:24]   PF14 Busqueda - OK
+[22:23:24] 
+=== CONSULTA ===
+[22:23:24] -> PF19 Consulta
+[22:23:25]   Monitoreando errores en L24 durante 3s...
+[22:23:28]   No se detectaron errores
+[22:23:28]   Pantalla cambio
+[22:23:28]   PF19 Consulta - OK
+[22:23:28] 
+=== VERIFICACION ===
+[22:23:28] Linea 008: Direccion:
+[22:23:28] 
+CON PERMISOS (paso PF19)
+[22:23:28] 
+=== LOGOUT ===
+[22:23:28]   Pantalla actual: VERIFICACION
+[22:23:32] Logout completado
+[22:23:32] 
+LOG: /app/logs/mapeo_20260216_222300.log

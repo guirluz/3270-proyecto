@@ -1,0 +1,50 @@
+[17:44:39] ======================================================================
+[17:44:39] MAPEO RR (s3270 - Linux/Docker)
+[17:44:39] ======================================================================
+[17:44:40] Conectando a 192.168.5.25:992...
+[17:44:43] Conectado
+[17:44:43] 
+=== LOGIN ===
+[17:44:45] -> Enter Login
+[17:44:46]   Monitoreando errores en L24 durante 4s...
+[17:44:50]   No se detectaron errores
+[17:44:50]   Pantalla cambio
+[17:44:50]   Enter Login - OK
+[17:44:50] 
+=== INFO ===
+[17:44:50] -> Enter Info
+[17:44:51]   Monitoreando errores en L24 durante 3s...
+[17:44:54]   No se detectaron errores
+[17:44:54]   Pantalla cambio
+[17:44:54]   Enter Info - OK
+[17:44:54] 
+=== MENU ===
+[17:44:55] -> Enter Menu
+[17:44:56]   Monitoreando errores en L24 durante 3s...
+[17:44:56]   ERROR [17:44:56.320] - No existe el usuario Q146407214.
+[17:44:56]   Captura guardada: captura_ERROR_1_Enter Menu_20260217_174456_1.txt
+[17:44:59]   Total errores capturados: 1
+[17:44:59]   Pantalla cambio
+[17:44:59] 
+ERROR CRITICO: string indices must be integers
+[17:44:59]   Captura guardada: captura_CRITICAL_ERROR_EXCEPTION_20260217_174459_2.txt
+[17:44:59] Traceback (most recent call last):
+  File "/app/app/../scripts/mapeo_rr.py", line 466, in ejecutar_mapeo
+    res = emu.ejecutar_accion("Enter()", "Enter Menu", espera_cambio=True, duracion_monitor=3)
+  File "/app/app/../scripts/mapeo_rr.py", line 347, in ejecutar_accion
+    return {"exito": False, "error": errores[0]['mensaje'], "errores_capturados": errores}
+TypeError: string indices must be integers
+
+[17:44:59] 
+=== LOGOUT ===
+[17:44:59]   -> PF(3) para salir de login
+[17:44:59]   PF(3) para limpiar login
+[17:45:01]   Login limpiado
+[17:45:01] 
+======================================================================
+[17:45:01] RESUMEN DE ERRORES (1 errores)
+[17:45:01] ======================================================================
+[17:45:01] 1. [17:44:56.320] Enter Menu: - No existe el usuario Q146407214.
+[17:45:01] ======================================================================
+[17:45:01] 
+LOG: /app/logs/mapeo_20260217_174439.log

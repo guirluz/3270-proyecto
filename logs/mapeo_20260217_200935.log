@@ -1,0 +1,225 @@
+[20:09:35] ======================================================================
+[20:09:35] MAPEO RR (s3270 - Linux/Docker)
+[20:09:35] ======================================================================
+[20:09:36] Conectando a 192.168.5.25:992...
+[20:09:39] Conectado
+[20:09:39]   --- PANTALLA [CONEXION] ---
+[20:09:39]    1| Inicio de Sesi?
+[20:09:39]    2| Sistema:   S10C78C2    Subsistema:   QINTER            Pantalla: QPADEV0036
+[20:09:39]    3| Usuario . . . .
+[20:09:39]    4| Contrase? . .
+[20:09:39]    5| 
+[20:09:39]    6| 
+[20:09:39]    7| 
+[20:09:39]    8| 
+[20:09:39]    9| 
+[20:09:39]   10| 
+[20:09:39]   11| 
+[20:09:39]   12| 
+[20:09:39]   13| 
+[20:09:39]   14| 
+[20:09:39]   15| 
+[20:09:39]   16| 
+[20:09:39]   17| 
+[20:09:39]   18| 
+[20:09:39]   19| Este sistema  es  s?  para  prop?tos autorizados  por  TELMEX COLOMBIA S.A. El p
+[20:09:39]   20| ropietario   del   usuario  es  responsable del uso  y  de  las  operacioneso tr
+[20:09:39]   21| ansacciones que se realicen en el sistema con el mismo.   Si  a?no cuentacon  un
+[20:09:39]   22| usuario  para  el  cumplimiento de sus labores solic?elo ante  su jefeinmediat
+[20:09:39]   23| o       de      conformidad      con    el  procedimiento   establecido
+[20:09:39]   24| (C) COPYRIGHT IBM CORP. 1980, 2018.
+[20:09:39]   25| 
+[20:09:39]   26| 
+[20:09:39]   27| 
+[20:09:39]   28| 
+[20:09:39]   29| 
+[20:09:39]   30| 
+[20:09:39]   31| 
+[20:09:39]   32| 
+[20:09:39]   33| 
+[20:09:39]   34| 
+[20:09:39]   35| 
+[20:09:39]   36| 
+[20:09:39]   37| 
+[20:09:39]   38| 
+[20:09:39]   39| 
+[20:09:39]   40| 
+[20:09:39]   41| 
+[20:09:39]   42| 
+[20:09:39]   43| 
+[20:09:39]   --- FIN PANTALLA ---
+[20:09:39] 
+=== LOGIN ===
+[20:09:41] -> Enter Login
+[20:09:42]   Monitoreando errores en L24 durante 4s...
+[20:09:46]   No se detectaron errores
+[20:09:46]   Pantalla cambio
+[20:09:46]   Enter Login - OK
+[20:09:46]   --- PANTALLA [Enter Login] ---
+[20:09:46]    1| Informaci?de inicio de sesi?[0m
+[20:09:46]    2| Sistema:   S10C78C2
+[20:09:46]    3| Inicio de sesi?anterior  . . . . . . . . :   17/02/26  15:05:11
+[20:09:46]    4| 
+[20:09:46]    5| 
+[20:09:46]    6| 
+[20:09:46]    7| 
+[20:09:46]    8| 
+[20:09:46]    9| 
+[20:09:46]   10| 
+[20:09:46]   11| 
+[20:09:46]   12| 
+[20:09:46]   13| 
+[20:09:46]   14| 
+[20:09:46]   15| 
+[20:09:46]   16| 
+[20:09:46]   17| 
+[20:09:46]   18| 
+[20:09:46]   19| 
+[20:09:46]   20| 
+[20:09:46]   21| Pulse Intro para continuar.
+[20:09:46]   22| 
+[20:09:46]   23| F3=Salir de petici?de inicio de sesi?  F9=Cambiar contrase?
+[20:09:46]   24| (C) COPYRIGHT IBM CORP. 1980, 2018.
+[20:09:46]   25| 
+[20:09:46]   26| 
+[20:09:46]   27| 
+[20:09:46]   28| 
+[20:09:46]   29| 
+[20:09:46]   30| 
+[20:09:46]   31| 
+[20:09:46]   32| 
+[20:09:46]   33| 
+[20:09:46]   34| 
+[20:09:46]   35| 
+[20:09:46]   36| 
+[20:09:46]   37| 
+[20:09:46]   38| 
+[20:09:46]   39| 
+[20:09:46]   40| 
+[20:09:46]   41| 
+[20:09:46]   42| 
+[20:09:46]   43| 
+[20:09:46]   --- FIN PANTALLA ---
+[20:09:46] 
+=== INFO ===
+[20:09:46] -> Enter Info
+[20:09:47]   Monitoreando errores en L24 durante 3s...
+[20:09:50]   No se detectaron errores
+[20:09:50]   Pantalla cambio
+[20:09:50]   Enter Info - OK
+[20:09:50]   --- PANTALLA [Enter Info] ---
+[20:09:50]    1| SCABLE          Menu Principal Sistema de Administracion Cable   RR Enterprises
+[20:09:50]    2| 
+[20:09:50]    3| Seleccione una de las siguientes opciones:
+[20:09:50]    4| 
+[20:09:50]    5| 1. Busqueda o Consulta del Suscriptor o la Casa
+[20:09:50]    6| 2. Mantenimiento de Archivos
+[20:09:50]    7| 3. Recibos de Caja, Ajustes de Caja y Depositos de Seguridad
+[20:09:50]    8| 4. Ordenes de Trabajo y Llamadas de Servicio
+[20:09:50]    9| 5. Reportes                              15. Addressable
+[20:09:50]   10| 6. Control de Inventario de Equipos      16. Telefon?
+[20:09:50]   11| 7. Parametros del Sistema                17. PQR
+[20:09:50]   12| 8. Fin de Dia
+[20:09:50]   13| 9. Fin de Mes
+[20:09:50]   14| 10. Fin de A?o
+[20:09:50]   15| 11. Miscelaneos
+[20:09:50]   16| 12. Co-Op Membership
+[20:09:50]   17| 13. TeleMercadeo
+[20:09:50]   18| 14. Utilidades PPV                        90. Finalizar Sesi?
+[20:09:50]   19| Selecci?o mandato
+[20:09:50]   20| ===>
+[20:09:50]   21| 
+[20:09:50]   22| F3=Salir  F4=Solicitud   F9=Recuperar  F12=Cancelar
+[20:09:50]   23| 
+[20:09:50]   24| 
+[20:09:50]   25| 
+[20:09:50]   26| 
+[20:09:50]   27| 
+[20:09:50]   28| 
+[20:09:50]   29| 
+[20:09:50]   30| 
+[20:09:50]   31| 
+[20:09:50]   32| 
+[20:09:50]   33| 
+[20:09:50]   34| 
+[20:09:50]   35| 
+[20:09:50]   36| 
+[20:09:50]   37| 
+[20:09:50]   38| 
+[20:09:50]   39| 
+[20:09:50]   40| 
+[20:09:50]   41| 
+[20:09:50]   42| 
+[20:09:50]   43| 
+[20:09:50]   --- FIN PANTALLA ---
+[20:09:50] 
+=== MENU ===
+[20:09:51] -> Enter Menu
+[20:09:52]   Monitoreando errores en L24 durante 3s...
+[20:09:55]   No se detectaron errores
+[20:09:55]   Pantalla cambio
+[20:09:55]   Enter Menu - OK
+[20:09:55]   --- PANTALLA [Enter Menu] ---
+[20:09:55]    1| CTS000        BUSQUEDA Y CONSULTA DE SUSCRIPTORES Y DE UNIDADES
+[20:09:55]    2| Nom :
+[20:09:55]    3| Nombre               :
+[20:09:55]    4| Apellido(s)          :
+[20:09:55]    5| 
+[20:09:55]    6| 
+[20:09:55]    7| 
+[20:09:55]    8| Direccion:
+[20:09:55]    9| Numero               :
+[20:09:55]   10| Calle                :
+[20:09:55]   11| No. Apartamento      :
+[20:09:55]   12| Codigo Comunidad     :
+[20:09:55]   13| Codigo Division      :
+[20:09:55]   14| Codigo Postal        :
+[20:09:55]   15| Etiqueta de la unidad:                                              N
+[20:09:55]   16| Nombre del Conyugue  :
+[20:09:55]   17| Equipo Inventario    :
+[20:09:55]   18| Telefono             :
+[20:09:55]   19| Cuenta del Suscriptor:
+[20:09:55]   20| F12=Ult.Cta  F4=Calendar
+[20:09:55]   21| F2=NotasMisc F5=Calles                 F7=Cuenta    F8=BusNombre F9=Direccion
+[20:09:55]   22| F10=BuUnidad              F13=Equipos  F14=BusTelef F15=BuEtique F16=BuConyug
+[20:09:55]   23| F17=NotasCom                           F20=Tarifa   F21=BuAdicio F22=Borra
+[20:09:55]   24| 
+[20:09:55]   25| 
+[20:09:55]   26| 
+[20:09:55]   27| 
+[20:09:55]   28| 
+[20:09:55]   29| 
+[20:09:55]   30| 
+[20:09:55]   31| 
+[20:09:55]   32| 
+[20:09:55]   33| 
+[20:09:55]   34| 
+[20:09:55]   35| 
+[20:09:55]   36| 
+[20:09:55]   37| 
+[20:09:55]   38| 
+[20:09:55]   39| 
+[20:09:55]   40| 
+[20:09:55]   41| 
+[20:09:55]   42| 
+[20:09:55]   43| 
+[20:09:55]   --- FIN PANTALLA ---
+[20:09:55] 
+=== BUSQUEDA ===
+[20:09:56] -> PF14 Busqueda
+[20:09:57]   Monitoreando errores en L24 durante 3s...
+[20:09:57]   ERROR [20:09:57.121] El numero de telefono esta en blanco.
+[20:09:57]   Captura guardada: captura_ERROR_1_PF14 Busqueda_20260217_200957_1.txt
+[20:10:00]   Total errores capturados: 1
+[20:10:00]   Pantalla cambio
+[20:10:00] 
+=== LOGOUT ===
+[20:10:03] Logout completado
+[20:10:03] 
+======================================================================
+[20:10:03] RESUMEN DE ERRORES (1 errores)
+[20:10:03] ======================================================================
+[20:10:03] 1. [20:09:57.121] PF14 Busqueda: El numero de telefono esta en blanco.
+[20:10:03] ======================================================================
+[20:10:03] 
+LOG: /app/logs/mapeo_20260217_200935.log

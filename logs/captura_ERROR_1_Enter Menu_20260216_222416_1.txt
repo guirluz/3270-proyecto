@@ -1,0 +1,51 @@
+======================================================================
+CAPTURA DE PANTALLA - ERROR_1
+Contexto: Enter Menu
+Timestamp: 2026-02-16 22:24:16
+======================================================================
+
+?
+Sistema:   S10C78C2    Subsistema:   QINTER            Pantalla: QPADEV0036
+Usuario . . . .  146407214
+Contrase? . .
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Este sistema  es  s?  para  prop?tos autorizados  por  TELMEX COLOMBIA S.A. El p
+?
+ansacciones que se realicen en el sistema con el mismo.   Si  a?no cuentacon  un
+?
+?
+- No existe el usuario Q146407214.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+======================================================================

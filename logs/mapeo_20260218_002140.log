@@ -1,0 +1,365 @@
+[00:21:40] ======================================================================
+[00:21:40] MAPEO RR (s3270 - Linux/Docker)
+[00:21:40] ======================================================================
+[00:21:41] Conectando a 192.168.5.25:992...
+[00:21:43] Conectado
+[00:21:43]   --- PANTALLA [CONEXION] ---
+[00:21:43]    1| Inicio de Sesi?
+[00:21:43]    2| Sistema:   S10C78C2    Subsistema:   QINTER1           Pantalla: QPADEV0036
+[00:21:43]    3| Usuario . . . .
+[00:21:43]    4| Contrase? . .
+[00:21:43]    5| 
+[00:21:43]    6| 
+[00:21:43]    7| 
+[00:21:43]    8| 
+[00:21:43]    9| 
+[00:21:43]   10| 
+[00:21:43]   11| 
+[00:21:43]   12| 
+[00:21:43]   13| 
+[00:21:43]   14| 
+[00:21:43]   15| 
+[00:21:43]   16| 
+[00:21:43]   17| 
+[00:21:43]   18| 
+[00:21:43]   19| Este sistema  es  s?  para  prop?tos autorizados  por  TELMEX COLOMBIA S.A. El p
+[00:21:43]   20| ropietario   del   usuario  es  responsable del uso  y  de  las  operacioneso tr
+[00:21:43]   21| ansacciones que se realicen en el sistema con el mismo.   Si  a?no cuentacon  un
+[00:21:43]   22| usuario  para  el  cumplimiento de sus labores solic?elo ante  su jefeinmediat
+[00:21:43]   23| o       de      conformidad      con    el  procedimiento   establecido
+[00:21:43]   24| (C) COPYRIGHT IBM CORP. 1980, 2018.
+[00:21:43]   25| 
+[00:21:43]   26| 
+[00:21:43]   27| 
+[00:21:43]   28| 
+[00:21:43]   29| 
+[00:21:43]   30| 
+[00:21:43]   31| 
+[00:21:43]   32| 
+[00:21:43]   33| 
+[00:21:43]   34| 
+[00:21:43]   35| 
+[00:21:43]   36| 
+[00:21:43]   37| 
+[00:21:43]   38| 
+[00:21:43]   39| 
+[00:21:43]   40| 
+[00:21:43]   41| 
+[00:21:43]   42| 
+[00:21:43]   43| 
+[00:21:43]   --- FIN PANTALLA ---
+[00:21:43] 
+=== LOGIN ===
+[00:21:44] -> Enter Login
+[00:21:45]   Monitoreando errores en L24 durante 3s...
+[00:21:48]   No se detectaron errores
+[00:21:48]   Pantalla cambio
+[00:21:48]   Enter Login - OK
+[00:21:48]   --- PANTALLA [Enter Login] ---
+[00:21:48]    1| Informaci?de inicio de sesi?[0m
+[00:21:48]    2| Sistema:   S10C78C2
+[00:21:48]    3| Inicio de sesi?anterior  . . . . . . . . :   17/02/26  17:03:42
+[00:21:48]    4| 
+[00:21:48]    5| 
+[00:21:48]    6| 
+[00:21:48]    7| 
+[00:21:48]    8| 
+[00:21:48]    9| 
+[00:21:48]   10| 
+[00:21:48]   11| 
+[00:21:48]   12| 
+[00:21:48]   13| 
+[00:21:48]   14| 
+[00:21:48]   15| 
+[00:21:48]   16| 
+[00:21:48]   17| 
+[00:21:48]   18| 
+[00:21:48]   19| 
+[00:21:48]   20| 
+[00:21:48]   21| Pulse Intro para continuar.
+[00:21:48]   22| 
+[00:21:48]   23| F3=Salir de petici?de inicio de sesi?  F9=Cambiar contrase?
+[00:21:48]   24| (C) COPYRIGHT IBM CORP. 1980, 2018.
+[00:21:48]   25| 
+[00:21:48]   26| 
+[00:21:48]   27| 
+[00:21:48]   28| 
+[00:21:48]   29| 
+[00:21:48]   30| 
+[00:21:48]   31| 
+[00:21:48]   32| 
+[00:21:48]   33| 
+[00:21:48]   34| 
+[00:21:48]   35| 
+[00:21:48]   36| 
+[00:21:48]   37| 
+[00:21:48]   38| 
+[00:21:48]   39| 
+[00:21:48]   40| 
+[00:21:48]   41| 
+[00:21:48]   42| 
+[00:21:48]   43| 
+[00:21:48]   --- FIN PANTALLA ---
+[00:21:48] 
+=== INFO ===
+[00:21:48] -> Enter Info
+[00:21:48]   Monitoreando errores en L24 durante 3s...
+[00:21:51]   No se detectaron errores
+[00:21:51]   Pantalla cambio
+[00:21:51]   Enter Info - OK
+[00:21:51]   --- PANTALLA [Enter Info] ---
+[00:21:51]    1| SCABLE          Menu Principal Sistema de Administracion Cable   RR Enterprises
+[00:21:51]    2| 
+[00:21:51]    3| Seleccione una de las siguientes opciones:
+[00:21:51]    4| 
+[00:21:51]    5| 1. Busqueda o Consulta del Suscriptor o la Casa
+[00:21:51]    6| 2. Mantenimiento de Archivos
+[00:21:51]    7| 3. Recibos de Caja, Ajustes de Caja y Depositos de Seguridad
+[00:21:51]    8| 4. Ordenes de Trabajo y Llamadas de Servicio
+[00:21:51]    9| 5. Reportes                              15. Addressable
+[00:21:51]   10| 6. Control de Inventario de Equipos      16. Telefon?
+[00:21:51]   11| 7. Parametros del Sistema                17. PQR
+[00:21:51]   12| 8. Fin de Dia
+[00:21:51]   13| 9. Fin de Mes
+[00:21:51]   14| 10. Fin de A?o
+[00:21:51]   15| 11. Miscelaneos
+[00:21:51]   16| 12. Co-Op Membership
+[00:21:51]   17| 13. TeleMercadeo
+[00:21:51]   18| 14. Utilidades PPV                        90. Finalizar Sesi?
+[00:21:51]   19| Selecci?o mandato
+[00:21:51]   20| ===>
+[00:21:51]   21| 
+[00:21:51]   22| F3=Salir  F4=Solicitud   F9=Recuperar  F12=Cancelar
+[00:21:51]   23| 
+[00:21:51]   24| 
+[00:21:51]   25| 
+[00:21:51]   26| 
+[00:21:51]   27| 
+[00:21:51]   28| 
+[00:21:51]   29| 
+[00:21:51]   30| 
+[00:21:51]   31| 
+[00:21:51]   32| 
+[00:21:51]   33| 
+[00:21:51]   34| 
+[00:21:51]   35| 
+[00:21:51]   36| 
+[00:21:51]   37| 
+[00:21:51]   38| 
+[00:21:51]   39| 
+[00:21:51]   40| 
+[00:21:51]   41| 
+[00:21:51]   42| 
+[00:21:51]   43| 
+[00:21:51]   --- FIN PANTALLA ---
+[00:21:51] 
+=== MENU ===
+[00:21:52] -> Enter Menu
+[00:21:52]   Monitoreando errores en L24 durante 2s...
+[00:21:54]   No se detectaron errores
+[00:21:54]   Pantalla cambio
+[00:21:54]   Enter Menu - OK
+[00:21:54]   --- PANTALLA [Enter Menu] ---
+[00:21:54]    1| CTS000        BUSQUEDA Y CONSULTA DE SUSCRIPTORES Y DE UNIDADES
+[00:21:54]    2| Nom :
+[00:21:54]    3| Nombre               :
+[00:21:54]    4| Apellido(s)          :
+[00:21:54]    5| 
+[00:21:54]    6| 
+[00:21:54]    7| 
+[00:21:54]    8| Direccion:
+[00:21:54]    9| Numero               :
+[00:21:54]   10| Calle                :
+[00:21:54]   11| No. Apartamento      :
+[00:21:54]   12| Codigo Comunidad     :
+[00:21:54]   13| Codigo Division      :
+[00:21:54]   14| Codigo Postal        :
+[00:21:54]   15| Etiqueta de la unidad:                                              N
+[00:21:54]   16| Nombre del Conyugue  :
+[00:21:54]   17| Equipo Inventario    :
+[00:21:54]   18| Telefono             :
+[00:21:54]   19| Cuenta del Suscriptor:
+[00:21:54]   20| F12=Ult.Cta  F4=Calendar
+[00:21:54]   21| F2=NotasMisc F5=Calles                 F7=Cuenta    F8=BusNombre F9=Direccion
+[00:21:54]   22| F10=BuUnidad              F13=Equipos  F14=BusTelef F15=BuEtique F16=BuConyug
+[00:21:54]   23| F17=NotasCom                           F20=Tarifa   F21=BuAdicio F22=Borra
+[00:21:54]   24| 
+[00:21:54]   25| 
+[00:21:54]   26| 
+[00:21:54]   27| 
+[00:21:54]   28| 
+[00:21:54]   29| 
+[00:21:54]   30| 
+[00:21:54]   31| 
+[00:21:54]   32| 
+[00:21:54]   33| 
+[00:21:54]   34| 
+[00:21:54]   35| 
+[00:21:54]   36| 
+[00:21:54]   37| 
+[00:21:54]   38| 
+[00:21:54]   39| 
+[00:21:54]   40| 
+[00:21:54]   41| 
+[00:21:54]   42| 
+[00:21:54]   43| 
+[00:21:54]   --- FIN PANTALLA ---
+[00:21:54] 
+=== BUSQUEDA ===
+[00:21:56]   --- PANTALLA [BUSQUEDA_CON_TELEFONO] ---
+[00:21:56]    1| CTS000        BUSQUEDA Y CONSULTA DE SUSCRIPTORES Y DE UNIDADES
+[00:21:56]    2| Nom :
+[00:21:56]    3| Nombre               :
+[00:21:56]    4| Apellido(s)          :
+[00:21:56]    5| 
+[00:21:56]    6| 
+[00:21:56]    7| 
+[00:21:56]    8| Direccion:
+[00:21:56]    9| Numero               :
+[00:21:56]   10| Calle                :
+[00:21:56]   11| No. Apartamento      :
+[00:21:56]   12| Codigo Comunidad     :
+[00:21:56]   13| Codigo Division      :
+[00:21:56]   14| Codigo Postal        :
+[00:21:56]   15| Etiqueta de la unidad:                                              N
+[00:21:56]   16| Nombre del Conyugue  :
+[00:21:56]   17| Equipo Inventario    :
+[00:21:56]   18| Telefono             :  3016650947
+[00:21:56]   19| Cuenta del Suscriptor:
+[00:21:56]   20| F12=Ult.Cta  F4=Calendar
+[00:21:56]   21| F2=NotasMisc F5=Calles                 F7=Cuenta    F8=BusNombre F9=Direccion
+[00:21:56]   22| F10=BuUnidad              F13=Equipos  F14=BusTelef F15=BuEtique F16=BuConyug
+[00:21:56]   23| F17=NotasCom                           F20=Tarifa   F21=BuAdicio F22=Borra
+[00:21:56]   24| 
+[00:21:56]   25| 
+[00:21:56]   26| 
+[00:21:56]   27| 
+[00:21:56]   28| 
+[00:21:56]   29| 
+[00:21:56]   30| 
+[00:21:56]   31| 
+[00:21:56]   32| 
+[00:21:56]   33| 
+[00:21:56]   34| 
+[00:21:56]   35| 
+[00:21:56]   36| 
+[00:21:56]   37| 
+[00:21:56]   38| 
+[00:21:56]   39| 
+[00:21:56]   40| 
+[00:21:56]   41| 
+[00:21:56]   42| 
+[00:21:56]   43| 
+[00:21:56]   --- FIN PANTALLA ---
+[00:21:56] -> PF14 Busqueda
+[00:21:56]   Monitoreando errores en L24 durante 2s...
+[00:21:58]   No se detectaron errores
+[00:21:58]   Pantalla cambio
+[00:21:58]   PF14 Busqueda - OK
+[00:21:58]   --- PANTALLA [PF14 Busqueda] ---
+[00:21:58]    1| CTS000-16-1              CONSULTA DE SUSCRIPTORES
+[00:21:58]    2| CLAUSULA DE PERMAN                                   ?: 22959299
+[00:21:58]    3| 1310 JUAN DAVID CASTA?EDA BELTRAN                                ACTIVO
+[00:21:58]    4| CR 16ASUR 64-08 APT PISO3                                    Servicios Actual N
+[00:21:58]    5| BOGOTA                         Division.....: BOGOTA         MODEM WIFI     1
+[00:21:58]    6| 001                            Comunidad: BOGOTA     BOG     SUSC CLARO V   1
+[00:21:58]    7| (Unid)                         Cd.Facturacion MENSUAL        FUNCIONALIDA   1
+[00:21:58]    8| (Ofic)                    RSch: CBR2       TXR:              LD 30 MINUTO   1
+[00:21:58]    9| (3rd )               TVC / BOG BOGOTA                        TELEFONIA      1 +
+[00:21:58]   10| Dia de cargo       :  2nd Del mes
+[00:21:58]   11| Ult fecha de cargo Feb 02/26 Fecha de digitacion May 16/25
+[00:21:58]   12| Fecha de instalacin May 16/25
+[00:21:58]   13| Fech.Ultima factura: Feb 02/26
+[00:21:58]   14| Total Ultim.Factura:       99900,00
+[00:21:58]   15| Ult. fecha de pago : Feb 09/26       Ultima OT o LLS    : 439178368
+[00:21:58]   16| Ultimo Pago hecho  :       99900,00  Fecha Ultima OT o LLS: May 16/25
+[00:21:58]   17| Saldo actual       :
+[00:21:58]   18| Renta mensual      :       99900,00
+[00:21:58]   19| Sub. Class
+[00:21:58]   20| Ultima fecha de firma: May 15/25 Cont  +
+[00:21:58]   21| F2=NotaM  F3=Fin   F5=Pago      F6=PPV F7=NotasE F8=Dir/Corr  F9=FPA  F10=Equi
+[00:21:58]   22| F13=Hist/Cr             F15=OT CS/DX    F16=Unidad
+[00:21:58]   23| F19=OT/L F20=DepSeg   F21=ActSus  F22=RegIpqr  F23=LLS      F24=M?
+[00:21:58]   24| 
+[00:21:58]   25| 
+[00:21:58]   26| 
+[00:21:58]   27| 
+[00:21:58]   28| 
+[00:21:58]   29| 
+[00:21:58]   30| 
+[00:21:58]   31| 
+[00:21:58]   32| 
+[00:21:58]   33| 
+[00:21:58]   34| 
+[00:21:58]   35| 
+[00:21:58]   36| 
+[00:21:58]   37| 
+[00:21:58]   38| 
+[00:21:58]   39| 
+[00:21:58]   40| 
+[00:21:58]   41| 
+[00:21:58]   42| 
+[00:21:58]   43| 
+[00:21:58]   --- FIN PANTALLA ---
+[00:21:58] 
+=== CONSULTA ===
+[00:21:58] -> PF19 Consulta
+[00:21:59]   Monitoreando errores en L24 durante 2s...
+[00:22:01]   No se detectaron errores
+[00:22:01]   Pantalla cambio
+[00:22:01]   PF19 Consulta - OK
+[00:22:01]   --- PANTALLA [PF19 Consulta] ---
+[00:22:01]    1| CTS019        CONSULTA ORDENES DE TRABAJO Y LLAMADAS DE SERVICIO
+[00:22:01]    2| Por suscriptor:
+[00:22:01]    3| 
+[00:22:01]    4| 1310 JUAN DAVID CASTA?EDA
+[00:22:01]    5| 
+[00:22:01]    6| 5=Ver        7=Despachar OT 9=Log OT/LLS
+[00:22:01]    7| N.OT/LL Direccion                               Div Com Tip Fecha     Es Cd
+[00:22:01]    8| 439178368   CR 16ASUR 64-08 APT PISO3            TVC BOG  N  May 16/25 C
+[00:22:01]    9| 
+[00:22:01]   10| 
+[00:22:01]   11| 
+[00:22:01]   12| 
+[00:22:01]   13| 
+[00:22:01]   14| 
+[00:22:01]   15| 
+[00:22:01]   16| 
+[00:22:01]   17| 
+[00:22:01]   18| 
+[00:22:01]   19| 
+[00:22:01]   20| 
+[00:22:01]   21| 
+[00:22:01]   22| 
+[00:22:01]   23| F3=Fin   F12=Anterior   F15=Plegar  F16=Solo LLS  F17=Solo OT
+[00:22:01]   24| 
+[00:22:01]   25| 
+[00:22:01]   26| 
+[00:22:01]   27| 
+[00:22:01]   28| 
+[00:22:01]   29| 
+[00:22:01]   30| 
+[00:22:01]   31| 
+[00:22:01]   32| 
+[00:22:01]   33| 
+[00:22:01]   34| 
+[00:22:01]   35| 
+[00:22:01]   36| 
+[00:22:01]   37| 
+[00:22:01]   38| 
+[00:22:01]   39| 
+[00:22:01]   40| 
+[00:22:01]   41| 
+[00:22:01]   42| 
+[00:22:01]   43| 
+[00:22:01]   --- FIN PANTALLA ---
+[00:22:01] 
+=== VERIFICACION ===
+[00:22:02] Linea 008: 439178368   CR 16ASUR 64-08 APT PISO3            TVC BOG  N  May 16/25
+[00:22:02] 
+CON PERMISOS
+[00:22:02] 
+=== LOGOUT ===
+[00:22:04] Logout completado
+[00:22:04] 
+LOG: /app/logs/mapeo_20260218_002140.log

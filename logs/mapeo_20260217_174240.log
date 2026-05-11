@@ -1,0 +1,38 @@
+[17:42:40] ======================================================================
+[17:42:40] MAPEO RR (s3270 - Linux/Docker)
+[17:42:40] ======================================================================
+[17:42:41] Conectando a 192.168.5.25:992...
+[17:42:44] Conectado
+[17:42:44] 
+=== LOGIN ===
+[17:42:46] -> Enter Login
+[17:42:47]   Monitoreando errores en L24 durante 4s...
+[17:42:47]   ERROR [17:42:47.667] - No existe el usuario NONE.
+[17:42:47]   Captura guardada: captura_ERROR_1_Enter Login_20260217_174247_1.txt
+[17:42:51]   Total errores capturados: 1
+[17:42:51]   Error en LOGIN - PF(3)
+[17:42:51]   PF(3) para limpiar login
+[17:42:53]   Login limpiado
+[17:42:53] 
+ERROR CRITICO: string indices must be integers
+[17:42:53]   Captura guardada: captura_CRITICAL_ERROR_EXCEPTION_20260217_174253_2.txt
+[17:42:53] Traceback (most recent call last):
+  File "scripts/mapeo_rr.py", line 437, in ejecutar_mapeo
+    res = emu.ejecutar_accion("Enter()", "Enter Login", espera_cambio=True, duracion_monitor=4)
+  File "scripts/mapeo_rr.py", line 336, in ejecutar_accion
+    return {"exito": False, "error": errores[0]['mensaje'], "errores_capturados": errores, "fase": "LOGIN"}
+TypeError: string indices must be integers
+
+[17:42:53] 
+=== LOGOUT ===
+[17:42:53]   -> PF(3) para salir de login
+[17:42:53]   PF(3) para limpiar login
+[17:42:55]   Login limpiado
+[17:42:55] 
+======================================================================
+[17:42:55] RESUMEN DE ERRORES (1 errores)
+[17:42:55] ======================================================================
+[17:42:55] 1. [17:42:47.667] Enter Login: - No existe el usuario NONE.
+[17:42:55] ======================================================================
+[17:42:55] 
+LOG: /app/logs/mapeo_20260217_174240.log
